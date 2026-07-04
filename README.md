@@ -389,7 +389,7 @@ Ingeniera en Desarrollo de Software
 
 Instituto Nacional de Santiago de María (INSAM)
 
-Proyecto desarrollado con fines académicos para la asignatura **Desarrollo de Software**.
+Proyecto desarrollado con fines académicos para el Módulo 6: Backend y API RESTful, Formación Kodigo
 
 ---
 
