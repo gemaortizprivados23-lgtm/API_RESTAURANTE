@@ -1,0 +1,70 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Rol {
+  ADMIN
+  CLIENTE
+}
+
+enum EstadoReservacion {
+  PENDIENTE
+  CONFIRMADA
+  CANCELADA
+}
+
+model Usuario {
+  id             Int              @id @default(autoincrement())
+  nombre         String
+  correo         String           @unique
+  password       String
+  rol            Rol              @default(CLIENTE)
+
+  reservaciones  Reservacion[]
+
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+
+  @@map("usuarios")
+}
+
+model Mesa {
+  id             Int              @id @default(autoincrement())
+  numero         Int              @unique
+  capacidad      Int
+  disponible     Boolean          @default(true)
+  activa         Boolean          @default(true)
+
+  reservaciones  Reservacion[]
+
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+
+  @@map("mesas")
+}
+
+model Reservacion {
+  id            Int                  @id @default(autoincrement())
+
+  fecha         DateTime
+  hora          String
+  comensales    Int
+
+  estado        EstadoReservacion    @default(PENDIENTE)
+
+  usuarioId     Int
+  mesaId        Int
+
+  usuario       Usuario @relation(fields: [usuarioId], references: [id])
+  mesa          Mesa    @relation(fields: [mesaId], references: [id])
+
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  @@map("reservaciones")
+}

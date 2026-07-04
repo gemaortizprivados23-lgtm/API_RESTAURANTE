@@ -1,0 +1,745 @@
+{
+  "meta": {
+    "format": "httpie",
+    "version": "1.0.0",
+    "contentType": "collection",
+    "schema": "https://schema.httpie.io/1.0.0.json",
+    "docs": "https://httpie.io/r/help/export-from-httpie",
+    "source": "HTTPie Desktop 2025.2.0"
+  },
+  "entry": {
+    "name": "API_RESTAURANTE",
+    "icon": {
+      "name": "default",
+      "color": "green"
+    },
+    "auth": {
+      "type": "none"
+    },
+    "requests": [
+      {
+        "name": "Login",
+        "url": "localhost:3000/api/auth/login",
+        "method": "POST",
+        "headers": [
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "{\n  \"correo\": \"gema@insam.edu.sv\",\n  \"password\": \"123456\"\n}",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Creación de usuarios",
+        "url": "localhost:3000/api/auth/login",
+        "method": "POST",
+        "headers": [
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          },
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "{\n    \"nombre\":\"Carlos Hernández\",\n    \"correo\":\"carlos@gmail.com\",\n    \"password\":\"123456\",\n    \"rol\":\"CLIENTE\"\n}",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Usuarios ADMIN",
+        "url": "localhost:3000/api/auth/admin/2",
+        "method": "PUT",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "none",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Obtener Mesas",
+        "url": "localhost:3000/api/mesas",
+        "method": "GET",
+        "headers": [],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "none",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Obtener Mesas -ID",
+        "url": "localhost:3000/api/mesas/1",
+        "method": "GET",
+        "headers": [],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "none",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Crear Mesa",
+        "url": "localhost:3000/api/mesas",
+        "method": "POST",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          },
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "{\n    \"numero\": 2,\n    \"capacidad\": 6,\n    \"disponible\": true,\n    \"activa\": true\n}",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Actualizar Mesa",
+        "url": "localhost:3000/api/mesas/2",
+        "method": "PUT",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          },
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "{\n    \"numero\": 2,\n    \"capacidad\": 7,\n    \"disponible\": true,\n    \"activa\": true\n}",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Eliminar Mesa",
+        "url": "localhost:3000/api/mesas/1",
+        "method": "DELETE",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          },
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Obtener todas las reservaciones",
+        "url": "localhost:3000/api/reservaciones",
+        "method": "GET",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          },
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Obtener una reservación por ID",
+        "url": "localhost:3000/api/reservaciones/1",
+        "method": "GET",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiY29ycmVvIjoianVhbkBjb3JyZW8uY29tIiwicm9sIjoiQURNSU4iLCJpYXQiOjE3ODI3OTE0MTYsImV4cCI6MTc4MjgyMDIxNn0.O8FRWtYEGYo-14-TsjonGwyuPakvxd9IMjExGKE-CLE",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Crear una reservación",
+        "url": "localhost:3000/api/reservaciones",
+        "method": "POST",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          },
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "{\n    \"fecha\": \"2026-07-15\",\n    \"hora\": \"19:00\",\n    \"comensales\": 4,\n    \"mesaId\": 1\n}",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Actualizar una reservación (cuando implementemos el endpoint PUT)",
+        "url": "localhost:3000/api/reservaciones/1",
+        "method": "PUT",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          },
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "{\n    \"fecha\": \"2026-07-06\",\n    \"hora\": \"20:00\",\n    \"comensales\": 5,\n    \"estado\": \"CONFIRMADA\",\n    \"mesaId\": 1\n}",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Confirmar reservación (ADMIN)",
+        "url": "localhost:3000/api/reservaciones/confirmar/2",
+        "method": "PUT",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          },
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Cancelar reservación (ADMIN)",
+        "url": "localhost:3000/api/reservaciones/cancelar/2",
+        "method": "PUT",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          },
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Eliminar reservación",
+        "url": "localhost:3000/api/reservaciones/1",
+        "method": "DELETE",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          },
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Listar Clientes",
+        "url": "localhost:3000/api/usuarios",
+        "method": "GET",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          },
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Registrar un usuario",
+        "url": "localhost:3000/api/auth/register",
+        "method": "POST",
+        "headers": [
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          },
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "{\n    \"nombre\": \" Rocío de Ochoa\",\n    \"correo\": \"rocio8a@gmail.com\",\n    \"password\": \"123456\"\n}",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Actualizar Cliente",
+        "url": "localhost:3000/api/usuarios/1",
+        "method": "PUT",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          },
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "{\n    \"nombre\": \"Juan Pérez\",\n    \"correo\": \"juan@correo.com\",\n    \"password\": \"123456\",\n    \"rol\": \"CLIENTE\"\n}",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      },
+      {
+        "name": "Eliminar Cliente",
+        "url": "localhost:3000/api/usuarios/3",
+        "method": "DELETE",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiY29ycmVvIjoiZ2VtYUBpbnNhbS5lZHUuc3YiLCJyb2wiOiJBRE1JTiIsImlhdCI6MTc4MzEyMzY2NiwiZXhwIjoxNzgzMTUyNDY2fQ.S50pArtUQCQJgyFHYtHUvEQh5nsCS9B2ymAbkiHbsM8",
+            "enabled": true
+          },
+          {
+            "name": "x-api-key",
+            "value": "{{APIKEY-RESTAURANT}}",
+            "enabled": true
+          }
+        ],
+        "queryParams": [],
+        "pathParams": [],
+        "auth": {
+          "type": "inherited"
+        },
+        "body": {
+          "type": "text",
+          "file": {
+            "name": ""
+          },
+          "text": {
+            "value": "{\n    \"nombre\":\"José Ramírez\",\n    \"correo\":\"jose@gmail.com\",\n    \"password\":\"123456\"\n}",
+            "format": "application/json"
+          },
+          "form": {
+            "isMultipart": false,
+            "fields": []
+          },
+          "graphql": {
+            "query": "",
+            "variables": ""
+          }
+        }
+      }
+    ]
+  }
+}
